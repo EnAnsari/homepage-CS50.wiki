@@ -17,7 +17,7 @@ By following this wiki, you’ll:
 
 ## 📄 Wiki Contents
 Here’s what each section of the wiki covers:
-1. 👉 Project Setup
+1. 👉 [Project Setup](https://github.com/EnAnsari/homepage-CS50/wiki/Project-Setup)
 2. 🎨 Designing the Google Docs Layout
 3. 👤 Creating the About Me Page
 4. 😄 Interests & Emoji Interaction Page
