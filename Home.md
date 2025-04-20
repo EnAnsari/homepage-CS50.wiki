@@ -30,6 +30,6 @@ Here’s what each section of the wiki covers:
 11. ❓ FAQs and Troubleshooting
 
 ## 💡 Tip
-You can clone or fork the [GitHub repository](https://github.com/EnAnsari/homepage-CS50/wiki/) to follow along or use it as a starter template for your own portfolio site.
+You can clone or fork the [GitHub repository](https://github.com/EnAnsari/homepage-CS50/) to follow along or use it as a starter template for your own portfolio site.
 
 Happy learning & building! 🚀
